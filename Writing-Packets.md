@@ -15,6 +15,7 @@ public class Driver {
     public static void main(String[] args) throws SocketException, UnknownHostException {
         // Create a PacketWriter
         final PacketWriter writer = new PacketWriter(new DatagramSocket());
+        writer.start();
 
         // Continually Write Packets
         final InetAddress serverAddress = InetAddress.getByName("server.com");
@@ -75,6 +76,7 @@ public class Driver {
         final int serverPort = 1234;
         final int clientPort = 1234;
         final PacketReadWriter readWriter = new PacketReadWriter("server-hostname.com", serverPort, clientPort);
+        readWriter.start();
 
         // Continually Write Packets
         while (true) {
