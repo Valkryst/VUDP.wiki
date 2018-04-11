@@ -1,4 +1,4 @@
-# With a PacketReader
+## With a PacketReader
 
 ```java
 package com.valkryst.VUDP;
@@ -30,7 +30,7 @@ public class Driver {
 }
 ```
 
-# With a PacketReadWriter
+## With a PacketReadWriter
 
 ```java
 package com.valkryst.VUDP;
