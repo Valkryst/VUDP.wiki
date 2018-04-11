@@ -39,7 +39,7 @@ public class Driver {
         }
     }
 
-    private static class Message implements Package {
+    private static class Message implements Package, Serializable {
         /** The message. */
         @Getter private final String message;
 
@@ -91,7 +91,7 @@ public class Driver {
         }
     }
 
-    private static class Message implements Package {
+    private static class Message implements Package, Serializable {
         /** The message. */
         @Getter private final String message;
 
