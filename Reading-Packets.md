@@ -14,6 +14,7 @@ public class Driver {
 
         // Create a PacketReader
         final PacketReader reader = new PacketReader(socket);
+        reader.start();
 
         // Continually Read Packets
         while (true) {
@@ -45,6 +46,7 @@ public class Driver {
         final int serverPort = 1234;
         final int clientPort = 1234;
         final PacketReadWriter readWriter = new PacketReadWriter("server-hostname.com", serverPort, clientPort);
+        readWriter.start();
 
         // Continually Read Packets
         while (true) {
